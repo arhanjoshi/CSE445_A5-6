@@ -1,0 +1,1 @@
+﻿<%@ ServiceHost Language="C#" Debug="true" Service="StudyHelperService.StudyService" CodeBehind="StudyService.svc.cs" %>

@@ -1,20 +1,11 @@
-# Build results
-bin/
-obj/
-TestResults/
-*.log
-
-# Visual Studio
+# VS
 .vs/
 *.user
 *.suo
 
-# NuGet
+# Build outputs
+bin/
+obj/
+
+# Packages
 packages/
-
-# Publish output
-**/PublishProfiles/
-
-# TEMP
-*.cache
-*.bak
